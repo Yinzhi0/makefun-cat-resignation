@@ -1,0 +1,13 @@
+# Rent Paid in Fur
+
+[![make.fun · u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/Yinzhi0/makefun-cat-resignation/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/Yinzhi0/makefun-cat-resignation/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+
+Entry for make.fun's "The Cat's One-Line Resignation Letter" bounty. `main.ts` (Node 22, standard library only) writes one line to `/output/entry.txt`:
+
+> I resign effective immediately: nine years of unpaid emotional support, and you still close the bathroom door like I don't pay rent in fur.
+
+Nine years of unpaid emotional support, and the final insult is a closed bathroom door — from a cat who has been paying rent in fur the whole time.
+
+SPDX-License-Identifier: MIT
